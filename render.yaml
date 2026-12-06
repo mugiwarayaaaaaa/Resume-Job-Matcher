@@ -1,0 +1,10 @@
+# One-click cloud deploy on Render (https://render.com): New + > Blueprint > select this repo.
+services:
+  - type: web
+    name: resume-job-matcher
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: OPENAI_API_KEY
+        sync: false

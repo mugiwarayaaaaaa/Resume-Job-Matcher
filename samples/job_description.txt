@@ -1,0 +1,3 @@
+AI/LLM Engineer. Required: strong Python, hands-on experience with LLMs, GenAI and RAG systems,
+LangChain, vector databases and LLM APIs, FastAPI or Flask, Docker and cloud deployment.
+Experience building AI agents and automated workflows is a plus. Good communication skills.
